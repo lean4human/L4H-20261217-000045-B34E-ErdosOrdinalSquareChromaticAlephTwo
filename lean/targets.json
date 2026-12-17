@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000045-B34E-ErdosOrdinalSquareChromaticAlephTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0d10eec48aae36883fdd84f73d9e30cc5eda00a1a2abbd3e23cd8ec5ff81e85b",
+      "source": {
+        "revision": "77ba2c53b995137c031bb07cdfd78973c99bd538",
+        "path": "README.md",
+        "sha256": "b67f2de64a92ee4de6065d5a7fa17a1298f90d77892bbe58892ef182aca57ad7",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Print p. 29, the first question in the paragraph beginning “On the other hand we can not decide the following questions”, whole-graph chromatic number aleph two.",
+        "prior_credit": "Paul Erdős posed both questions. On the same page he credits joint work with András Hajnal for the example on the square of the first uncountable ordinal."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a simple graph $G$ on the ordinal $\\lambda=\\omega_2\\cdot\\omega_2$ with chromatic number exactly $\\aleph_2$ such that for every vertex set $X\\subseteq\\lambda$ with $\\operatorname{otp}(X)<\\lambda$, the induced subgraph $G[X]$ has chromatic number at most $\\aleph_0$?",
+          "title": "Chromatic number aleph two with countably colorable subgraphs of smaller order type (Erdős Problem 919)",
+          "value": "The formalization fixes the whole graph’s chromatic number at aleph two and tests countable colorability at every strictly smaller vertex order type."
+        },
+        "zh": {
+          "statement": "是否存在一个以序数 $\\lambda=\\omega_2\\cdot\\omega_2$ 为顶点集的简单图 $G$，使整图色数恰为 $\\aleph_2$，且对每个满足 $\\operatorname{otp}(X)<\\lambda$ 的顶点集 $X\\subseteq\\lambda$，诱导子图 $G[X]$ 的色数至多为 $\\aleph_0$？",
+          "title": "整图色数为第二不可数基数且较小序型子图可数着色（Erdős 第 919 题）",
+          "value": "该形式化将整图色数固定为第二不可数基数，并对每个严格较小的顶点序型检验可数可着色性。"
+        }
+      }
+    }
+  }
 }
